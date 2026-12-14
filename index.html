@@ -280,7 +280,7 @@ const TIERS = { god: "God", a: "Tiers A", b: "Tiers B" };
 const STATUS = { "a-lire": "À lire", "en-cours": "En cours", "lu": "Lu" };
 const OWN = { papier: "Papier", audible: "Audible", non: "À acheter" };
 const VIEWS = ["lecture", "bibliotheque", "carnet"];
-const VERSION = "2.2";
+const VERSION = "2.3";
 
 const S = { data: null, meta: { lastExport: 0, changedAt: 0 }, view: "lecture", q: "", track: "all", status: "all", carnet: "notes", sheet: null };
 
@@ -910,7 +910,7 @@ async function exportData() {
 }
 let pendingImport = null, pendingAdd = null;
 // Ajouts déposés par Claude dans le dépôt : appliqués une seule fois, automatiquement, au démarrage.
-const PENDING_ADDS = [];
+const PENDING_ADDS = ["ajouts/2026-12-14-zarathoustra.json"];
 async function applyPendingAdds() {
   const done = S.meta.appliedAdds || [];
   for (const f of PENDING_ADDS) {

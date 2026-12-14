@@ -1,0 +1,68 @@
+{
+ "app": "codex-ajouts",
+ "v": 1,
+ "createdAt": "2026-12-14T18:40:00Z",
+ "books": [
+  {
+   "id": "ainsi-parlait-zarathoustra",
+   "quotes": [
+    [
+     "Je vais vous dire trois métamorphoses de l'esprit : comment l'esprit devient chameau, comment le chameau devient lion, et comment enfin le lion devient enfant.",
+     "Les trois métamorphoses, trad. Henri Albert"
+    ],
+    [
+     "L'enfant est innocence et oubli, un renouveau et un jeu, une roue qui roule sur elle-même, un premier mouvement, une sainte affirmation.",
+     "Les trois métamorphoses, trad. Henri Albert"
+    ],
+    [
+     "Serait-ce possible ! Ce vieux saint dans sa forêt n'a pas encore entendu dire que Dieu est mort !",
+     "La mort de Dieu, Prologue 2, trad. Henri Albert"
+    ],
+    [
+     "Je vous enseigne le Surhumain. L'homme est quelque chose qui doit être surmonté.",
+     "Le surhumain, Prologue 3, trad. Henri Albert"
+    ],
+    [
+     "Je vous en conjure, mes frères, restez fidèles à la terre.",
+     "Le surhumain, Prologue 3, trad. Henri Albert"
+    ],
+    [
+     "« Nous avons inventé le bonheur », disent les derniers hommes, et ils clignent de l'œil.",
+     "Le dernier homme, Prologue 5, trad. Henri Albert"
+    ],
+    [
+     "Partout où j'ai trouvé quelque chose de vivant, j'ai trouvé de la volonté de puissance ; et même dans la volonté de celui qui obéit, j'ai trouvé la volonté d'être maître.",
+     "La volonté de puissance, De la victoire sur soi-même, trad. Henri Albert"
+    ],
+    [
+     "Que l'homme soit délivré de la vengeance : c'est là pour moi le pont qui mène au plus haut espoir, un arc-en-ciel après de longs orages.",
+     "L'esprit de vengeance, Des tarentules, trad. Henri Albert, formulation proche"
+    ],
+    [
+     "Ceci, oui, ceci seul est la vengeance même : le ressentiment de la volonté contre le temps et son « cela fut ».",
+     "L'esprit de vengeance, De la rédemption, trad. Henri Albert, formulation proche"
+    ],
+    [
+     "Sauver ceux qui sont passés et transformer tout « cela fut » en « ainsi l'ai-je voulu » : voilà seulement ce que j'appellerais rédemption.",
+     "« Ainsi l'ai-je voulu », De la rédemption, trad. Henri Albert, formulation proche"
+    ],
+    [
+     "« Était-ce là la vie ? » dirai-je à la mort. « Eh bien ! Encore une fois ! »",
+     "L'éternel retour, De la vision et de l'énigme, trad. Henri Albert"
+    ],
+    [
+     "Toute joie veut l'éternité, veut la profonde, profonde éternité !",
+     "L'éternel retour, Le chant d'ivresse, trad. Henri Albert"
+    ],
+    [
+     "Lorsque Zarathoustra eut atteint sa trentième année, il quitta sa patrie et le lac de sa patrie et s'en alla dans les montagnes. Là il jouit de son esprit et de sa solitude et ne s'en lassa point durant dix années.",
+     "La solitude, Prologue 1, trad. Henri Albert"
+    ],
+    [
+     "Fuis, mon ami, fuis dans ta solitude !",
+     "La solitude, Des mouches de la place publique, trad. Henri Albert"
+    ]
+   ]
+  }
+ ]
+}
